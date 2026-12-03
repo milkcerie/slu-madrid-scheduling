@@ -1,4 +1,4 @@
-"""Scheduling rules (FR-10 to FR-13, FR-17).
+"""Scheduling rules (FR-10 to FR-13, FR-17 in srs).
 
 Every rule is a subclass of the abstract Constraint class (NFR-08). The
 SchedulingManager just loops over a list of Constraint objects and calls check()
