@@ -1,9 +1,9 @@
 """Colours and ttk styles (SLU blue, like Mira's Figma mockup)."""
 from tkinter import ttk
 
-NAVY = "#003DA5"
+NAVY = "#003DA5" #royal blue - main ui color
 DARK = "#002B73"
-BG = "#F4F6FA"
+BG = "#F4F6FA" #white
 OK = "#DDEBFF"
 CLASH = "#FFF1C2"
 BAD = "#FFD9D6"
