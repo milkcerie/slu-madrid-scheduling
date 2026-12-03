@@ -67,7 +67,7 @@ class TimetableView(ttk.Frame):
         ttk.Label(side, text="Conflict report", style="H2.TLabel").pack(anchor="w")
         self.report = tk.Text(side, wrap="word", relief="flat", font=("Helvetica", 10), bg="white")
         self.report.pack(fill="both", expand=True, pady=6)
-        for tag, colour in (("Conflict", BAD), ("Student clash", CLASH), ("Unscheduled", "#EEF2F6")):
+        for tag, colour in (("Conflict", BAD), ("Student clash", CLASH), ("Unscheduled", "#333333")):
             self.report.tag_configure(tag, background=colour)
         self.report.tag_configure("link", foreground=NAVY, underline=True)
 
